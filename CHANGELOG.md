@@ -5,6 +5,13 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [1.1.0](https://github.com/richardfox528/chesjob/compare/chesjob-v1.0.0...chesjob-v1.1.0) (2027-01-01)
+
+
+### Features
+
+* initialize Android project with Gradle setup and dependencies ([e3aea91](https://github.com/richardfox528/chesjob/commit/e3aea913433a6a73c391ca3433a43ac20d7da1ca))
+
 ## [Unreleased]
 
 ### Added
