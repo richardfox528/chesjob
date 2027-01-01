@@ -16,7 +16,7 @@ Android Studio, or use the Gradle wrapper from `android/`.
 
 - JDK 17 or later.
 - Android SDK 37.1 and build tools.
-- A device or emulator running Android 8.1 (API 27) or later.
+- A device or emulator running Android 10 (API 29) or later.
 
 ### Build and checks
 
@@ -87,12 +87,24 @@ calculate the next semantic version and update `CHANGELOG.md`:
 
 - `feat:` for new features (minor release)
 - `fix:` for bug fixes (patch release)
-- `feat!:` or `fix!:` for breaking changes (major release)
-- `docs:`, `test:`, `chore:`, `refactor:`, and `ci:` for maintenance changes
+- `perf:` for performance improvements
+- `refactor:` for internal code changes without intended behavior changes
+- `docs:` for documentation-only changes
+- `test:` for test-only changes
+- `style:` for formatting or style changes without behavior changes
+- `build:` for build system or dependency changes
+- `ci:` for continuous integration and workflow changes
+- `chore:` for maintenance tasks
+- `revert:` for reverting a previous commit
+- Add `!` after the type or scope (for example, `feat!:` or `fix(api)!:`) for
+  breaking changes. A `BREAKING CHANGE:` footer is also supported.
 
+`feat:` creates a minor release, `fix:` creates a patch release, and breaking
+changes create a major release. Maintenance types such as `docs:`, `test:`,
+`chore:`, `build:`, and `ci:` do not normally trigger a release by themselves.
 When commits are merged to `main`/`master`, Release Please opens or updates a
-release PR. Merging that PR creates the `vX.Y.Z` tag and GitHub Release, then
-builds and attaches the signed Android APK.
+release PR. Merging that PR creates the `chesjob-vX.Y.Z` tag and GitHub
+Release, then builds and attaches the signed Android APKs.
 
 ## License
 

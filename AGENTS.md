@@ -153,3 +153,19 @@
   indicator and keep the button's progress text coherent with the action.
 - Use Material icons from the Compose Material icon set so buttons stay
   consistent across the Android UI.
+
+## Commit Messages
+
+- Use Conventional Commit messages in English: `type(scope): description`.
+- Common types are `feat` (feature), `fix` (bug fix), `perf` (performance),
+  `docs` (documentation), `style` (formatting), `refactor` (internal
+  restructuring), `test` (tests), `build` (build system or dependencies),
+  `ci` (continuous integration), `chore` (maintenance), and `revert`
+  (reverting a prior commit).
+- Mark breaking changes with `!` after the type or scope, such as
+  `feat!: description` or `fix(api)!: description`; a `BREAKING CHANGE:`
+  footer is also supported.
+- Release Please uses Conventional Commits for release versions: `feat`
+  normally increments the minor version, `fix` increments the patch version,
+  and breaking changes increment the major version. Maintenance commits do
+  not normally trigger a release by themselves.
