@@ -5,6 +5,13 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [1.2.0](https://github.com/richardfox528/chesjob/compare/chesjob-v1.1.0...chesjob-v1.2.0) (2027-01-01)
+
+
+### Features
+
+* add daily GitHub release updates ([ba50857](https://github.com/richardfox528/chesjob/commit/ba50857d7c597748e34935d859a835c4ae5d0e61))
+
 ## [1.1.0](https://github.com/richardfox528/chesjob/compare/chesjob-v1.0.0...chesjob-v1.1.0) (2027-01-01)
 
 
