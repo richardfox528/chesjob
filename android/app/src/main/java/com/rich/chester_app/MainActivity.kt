@@ -16,6 +16,7 @@ import androidx.core.content.IntentCompat
 import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 import com.rich.chester_app.data.AppPreferences
 import com.rich.chester_app.data.CapturedPost
+import com.rich.chester_app.data.updates.GitHubUpdateScheduler
 import com.rich.chester_app.ui.JobAssistantApp
 
 class MainActivity : AppCompatActivity() {
@@ -26,6 +27,7 @@ class MainActivity : AppCompatActivity() {
         installSplashScreen()
         enableEdgeToEdge()
         super.onCreate(savedInstanceState)
+        GitHubUpdateScheduler.ensureScheduled(this)
         val preferences = AppPreferences(this)
         AppCompatDelegate.setDefaultNightMode(
             if (preferences.darkMode) AppCompatDelegate.MODE_NIGHT_YES

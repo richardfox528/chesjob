@@ -18,7 +18,8 @@ All job data is stored on your device:
 - The Android application also keeps an encrypted local cache for these
   collections and pending local operations.
 - Imported CV PDF files are stored in app-private storage, organized by role.
-- Preferences for theme, language, and capture settings are kept locally.
+- Preferences for theme, language, capture settings, and automatic update
+  checks are kept locally.
 - An encrypted local form-fill log and a daily form counter are kept in
   app-private storage.
 - Credentials and database encryption keys are stored encrypted with Android
@@ -35,8 +36,9 @@ addresses, or CV contents.
 
 ## When data leaves the device
 
-Data is transmitted to third parties only when a feature you invoke requires
-it:
+Data is transmitted to third parties only when required by an app feature. The
+automatic GitHub release check is enabled by default and can be disabled in
+**Settings > App updates**:
 
 - **Groq** receives captured job-post text, vacancy fields, CV metadata (role,
   language, filename, tags, and summary), and a short excerpt from the first
@@ -52,6 +54,15 @@ it:
 - **SMTP/Gmail**: when you explicitly confirm an email, the app sends the
   email and the validated CV PDF through your configured SMTP server. The SMTP
   credentials remain encrypted on your device.
+- **GitHub Releases**: the app requests public release information when you
+  manually check or during an approximately daily background check while
+  automatic checks are enabled. Android may defer background work, and
+  notifications must be enabled to receive an update alert. If you choose to
+  update, the app downloads the APK matching
+  your device architecture. GitHub receives ordinary network metadata, such as
+  your IP address. No CVs, credentials, or app data are sent to GitHub. Android
+  displays its package installer and requires your confirmation; the app never
+  installs updates silently.
 - The app connects directly to these external providers over HTTPS. The
   embedded backend does not expose a network server or send your data to any
   other service.
@@ -67,10 +78,14 @@ it:
 ## Device permissions
 
 - **Internet**: used to contact public job providers, Groq, and your SMTP server
-  when you enable those features.
-- **Notifications (Android 13 and later)**: used to show whether the optional
-  screen capture service is active and to show form-filling progress with a
-  cancel action.
+  when you enable those features, and GitHub when you manually check for or
+  download an app update or when the scheduled background update check runs.
+- **Install unknown apps**: Android may ask you to allow ChesJob to install
+  APKs when you choose to install a downloaded update. Android still requires
+  you to confirm each installation.
+- **Notifications**: used to show capture-service status, form-filling
+  progress with a cancel action, and (when enabled) new update alerts. Android
+  13 and later require notification permission.
 - **Accessibility service (optional)**: displays a floating capture control
   and reads visible screen text for capture only after you tap that control.
   On Android 11 and later, tapping the control may take a single screenshot to

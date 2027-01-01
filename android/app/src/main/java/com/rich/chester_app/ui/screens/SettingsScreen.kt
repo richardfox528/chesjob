@@ -110,6 +110,8 @@ fun SettingsScreen(
             onClearLocalData = onClearLocalData,
         )
 
+        SettingsAppUpdateSection()
+
         ScreenSectionTitle(stringResource(R.string.settings_cvs_section))
         ScreenCard {
             Row(

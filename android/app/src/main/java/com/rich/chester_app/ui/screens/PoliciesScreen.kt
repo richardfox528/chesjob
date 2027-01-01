@@ -53,6 +53,7 @@ private val policySections = listOf(
         R.string.policies_permissions_title,
         listOf(
             R.string.policies_permissions_network,
+            R.string.policies_permissions_install,
             R.string.policies_permissions_notifications,
             R.string.policies_permissions_accessibility,
             R.string.policies_permissions_files,

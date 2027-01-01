@@ -71,6 +71,21 @@ class AppPreferences(context: Context) {
             )
         }
 
+    var lastNotifiedGithubUpdateVersion: String?
+        get() = preferences.getString(KEY_LAST_NOTIFIED_GITHUB_UPDATE_VERSION, null)
+        set(value) {
+            preferences.edit {
+                if (value == null) remove(KEY_LAST_NOTIFIED_GITHUB_UPDATE_VERSION)
+                else putString(KEY_LAST_NOTIFIED_GITHUB_UPDATE_VERSION, value)
+            }
+        }
+
+    var automaticGithubUpdateChecks: Boolean
+        get() = preferences.getBoolean(KEY_AUTOMATIC_GITHUB_UPDATE_CHECKS, true)
+        set(value) {
+            preferences.edit { putBoolean(KEY_AUTOMATIC_GITHUB_UPDATE_CHECKS, value) }
+        }
+
     companion object {
         const val PREFERENCES_NAME = "job_assistant_settings"
         const val KEY_CAPTURE_ENABLED = "capture_enabled"
@@ -84,5 +99,9 @@ class AppPreferences(context: Context) {
         private const val DEFAULT_CAPTURE_FAB_Y = 0.84f
         private const val KEY_DARK_MODE = "dark_mode"
         private const val KEY_LANGUAGE = "app_language"
+        private const val KEY_LAST_NOTIFIED_GITHUB_UPDATE_VERSION =
+            "last_notified_github_update_version"
+        private const val KEY_AUTOMATIC_GITHUB_UPDATE_CHECKS =
+            "automatic_github_update_checks"
     }
 }

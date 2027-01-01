@@ -22,6 +22,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
   partial progress, a daily limit of 15 forms, and an encrypted local fill log.
 - Automatic CV language detection during PDF import without a manual language
   selector, keeping one Spanish and one English CV.
+- Manual and approximately daily background GitHub Releases checks with
+  update notifications, ABI-matched APK downloads, SHA-256 verification, and
+  Android's user-confirmed package installer.
 
 ### Changed
 

@@ -381,6 +381,16 @@ date:
 4. The workflow builds, signs, verifies, and uploads one release APK per
    supported ABI to the GitHub Release.
 
+Users can manually check for updates from **Settings > App updates**. ChesJob
+checks GitHub Releases in the background about once a day by default when a
+network is available. You can turn automatic checks off in **Settings > App
+updates**. Android may defer background work; if notifications are enabled, a
+notification appears when a newer release is found. The user must open
+**Settings > App updates** to download the APK for the device architecture and
+launch Android's package installer. Android may require allowing ChesJob to
+install unknown apps, and the user must confirm each installation. Updates
+are never installed silently.
+
 Release signing uses the `ANDROID_KEYSTORE_BASE64`,
 `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS`, and `ANDROID_KEY_PASSWORD`
 repository secrets. Optionally configure a `RELEASE_PLEASE_TOKEN` repository

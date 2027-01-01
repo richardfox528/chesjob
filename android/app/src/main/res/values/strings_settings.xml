@@ -57,5 +57,27 @@
     <string name="settings_delete_local_data_confirm">This deletes the local databases, pending changes, cached files, and CV copies stored on this device. Your configuration and app preferences are kept. This cannot be undone.</string>
     <string name="settings_local_data_cleared">Local data deleted.</string>
     <string name="settings_local_data_error">Could not update local data. Try again.</string>
+    <string name="settings_updates_section">App updates</string>
+    <string name="settings_updates_description">Check the latest stable ChesJob release on GitHub. Downloads always require your action and Android confirmation.</string>
+    <string name="settings_updates_automatic_title">Automatic daily checks</string>
+    <string name="settings_updates_automatic_description">Check GitHub in the background about once a day when connected. Android may defer checks; enable notifications below to receive update alerts.</string>
+    <string name="settings_updates_manage_notifications">Manage notification settings</string>
+    <string name="settings_updates_notification_settings_failed">Could not open notification settings. Enable ChesJob notifications from Android app settings.</string>
+    <string name="settings_updates_channel_name">App updates</string>
+    <string name="settings_updates_notification_title">ChesJob update available</string>
+    <string name="settings_updates_notification_body">Version %1$s is available for %2$s. Open ChesJob, then Settings &gt; App updates to download it.</string>
+    <string name="settings_updates_check">Check for updates</string>
+    <string name="settings_updates_checking">Checking GitHub releases…</string>
+    <string name="settings_updates_up_to_date">You are using the latest version (%1$s).</string>
+    <string name="settings_updates_no_compatible_apk">Version %1$s is available, but there is no APK for this device.</string>
+    <string name="settings_updates_available">Version %1$s is available for %2$s.</string>
+    <string name="settings_updates_download_install">Download and install %1$s</string>
+    <string name="settings_updates_downloading">Downloading version %1$s…</string>
+    <string name="settings_updates_downloaded">Version %1$s is downloaded. Android will ask you to confirm installation.</string>
+    <string name="settings_updates_install">Install version %1$s</string>
+    <string name="settings_updates_install_permission">Allow ChesJob to install unknown apps in Android settings, return here, and tap Install again.</string>
+    <string name="settings_updates_check_failed">Could not check GitHub for updates. Check your connection and try again.</string>
+    <string name="settings_updates_download_failed">Could not download or verify the APK. Check your connection and try again.</string>
+    <string name="settings_updates_install_failed">Android could not open the required installation screen. Return to Settings and try again.</string>
     <string name="settings_version">Version %1$s</string>
 </resources>
