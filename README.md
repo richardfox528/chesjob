@@ -361,15 +361,15 @@ to commit SHAs. Dependabot keeps Gradle and GitHub Actions dependencies up to
 date:
 
 - `android-apk.yml` runs Android unit tests and lint, builds the app, and
-  uploads a debug APK artifact on branches and pull requests.
+  uploads debug APKs for each supported ABI on branches and pull requests.
 - `codeql.yml` runs CodeQL static analysis for the Kotlin and Java Android
   sources.
 - `release-please.yml` uses
   [Release Please](https://github.com/googleapis/release-please-action) with
   Conventional Commits to maintain a release PR and update `CHANGELOG.md` and
   `version.txt`, then creates the tag and GitHub Release when the release PR
-  is merged. The same workflow builds the signed release APK and attaches it to
-  that GitHub Release.
+  is merged. The same workflow builds signed release APKs for each supported
+  ABI and attaches them to that GitHub Release.
 
 ### Release flow
 
@@ -377,9 +377,9 @@ date:
    `chore:`, etc.).
 2. Release Please opens or updates a release PR with the next version and
    changelog entries.
-3. Merge the release PR to create the `vX.Y.Z` tag and GitHub Release.
-4. The workflow builds, signs, verifies, and uploads the release APK to the
-   GitHub Release.
+3. Merge the release PR to create the `chesjob-vX.Y.Z` tag and GitHub Release.
+4. The workflow builds, signs, verifies, and uploads one release APK per
+   supported ABI to the GitHub Release.
 
 Release signing uses the `ANDROID_KEYSTORE_BASE64`,
 `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS`, and `ANDROID_KEY_PASSWORD`

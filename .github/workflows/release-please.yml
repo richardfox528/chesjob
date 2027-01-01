@@ -34,7 +34,7 @@ jobs:
           manifest-file: .release-please-manifest.json
 
   build-release-apk:
-    name: Build and attach signed release APK
+    name: Build and attach signed release APKs
     needs: release-please
     if: needs.release-please.outputs.release_created == 'true'
     runs-on: ubuntu-latest
@@ -70,7 +70,7 @@ jobs:
       - name: Resolve release version from tag
         id: version
         run: |
-          VERSION_NAME="${RELEASE_TAG#v}"
+          VERSION_NAME="${RELEASE_TAG#chesjob-v}"
           VERSION_CODE="${GITHUB_RUN_NUMBER}"
           echo "name=$VERSION_NAME" >> "$GITHUB_OUTPUT"
           echo "code=$VERSION_CODE" >> "$GITHUB_OUTPUT"
@@ -86,7 +86,7 @@ jobs:
           printf '%s' "$ANDROID_KEYSTORE_BASE64" | base64 --decode > "$RUNNER_TEMP/release.jks"
           echo "ANDROID_KEYSTORE_PATH=$RUNNER_TEMP/release.jks" >> "$GITHUB_ENV"
 
-      - name: Build signed release APK
+      - name: Build signed release APKs
         env:
           ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
           ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
@@ -100,28 +100,48 @@ jobs:
             -PVERSION_NAME="${{ steps.version.outputs.name }}" \
             -PVERSION_CODE="${{ steps.version.outputs.code }}"
 
-      - name: Verify signed release APK
+      - name: Verify signed release APKs
         run: |
-          APK="app/build/outputs/apk/release/app-release.apk"
-          if [ ! -f "$APK" ]; then
-            echo "::error::Expected signed APK at $APK"
-            ls -R app/build/outputs/apk || true
-            exit 1
-          fi
-          "$ANDROID_HOME/build-tools/36.0.0/apksigner" verify --verbose "$APK"
+          APK_DIR="app/build/outputs/apk/release"
+          for ABI in armeabi-v7a arm64-v8a x86 x86_64; do
+            APK="$APK_DIR/app-$ABI-release.apk"
+            if [ ! -f "$APK" ]; then
+              echo "::error::Expected signed APK at $APK"
+              ls -R "$APK_DIR" || true
+              exit 1
+            fi
+            "$ANDROID_HOME/build-tools/36.0.0/apksigner" verify --verbose "$APK"
+          done
 
-      - name: Upload release APK artifact
+      - name: Upload release APK artifacts
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
-          name: chesjob-release-apk-${{ needs.release-please.outputs.tag_name }}
-          path: android/app/build/outputs/apk/release/app-release.apk
+          name: chesjob-release-apks-${{ needs.release-please.outputs.tag_name }}
+          path: android/app/build/outputs/apk/release/app-*-release.apk
           if-no-files-found: error
           retention-days: 30
 
-      - name: Attach APK to GitHub Release
+      - name: Attach APKs to GitHub Release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          ASSET="${{ runner.temp }}/chesjob-${RELEASE_TAG#chesjob-v}.apk"
-          cp app/build/outputs/apk/release/app-release.apk "$ASSET"
-          gh release upload "$RELEASE_TAG" "$ASSET" --repo "$GITHUB_REPOSITORY" --clobber
+          VERSION="${RELEASE_TAG#chesjob-v}"
+          APK_DIR="app/build/outputs/apk/release"
+          APKS=("$APK_DIR"/app-*-release.apk)
+          if [ "${#APKS[@]}" -ne 4 ]; then
+            echo "::error::Expected four ABI-specific APKs, found ${#APKS[@]}."
+            ls -R "$APK_DIR" || true
+            exit 1
+          fi
+
+          ASSETS=()
+          for APK in "${APKS[@]}"; do
+            APK_NAME="$(basename "$APK")"
+            ABI="${APK_NAME#app-}"
+            ABI="${ABI%-release.apk}"
+            ASSET="${{ runner.temp }}/chesjob-${VERSION}-${ABI}.apk"
+            cp "$APK" "$ASSET"
+            ASSETS+=("$ASSET")
+          done
+
+          gh release upload "$RELEASE_TAG" "${ASSETS[@]}" --repo "$GITHUB_REPOSITORY" --clobber
