@@ -1,0 +1,78 @@
+<resources>
+    <string name="custom_search_intro">Saved searches keep your filters in the encrypted local backend. Enabled searches run automatically every 2 to 8 hours while the app is running; job providers are contacted at most every 6 hours, and results plus run history are stored locally for offline viewing.</string>
+    <string name="custom_search_add">New saved search</string>
+    <string name="custom_search_loading">Loading saved searches.</string>
+    <string name="custom_search_empty">No saved searches yet. Set filters in Search and tap Save
+        search, or create one here.</string>
+    <string name="custom_search_error">Could not load saved searches. Try refreshing local data.</string>
+    <string name="custom_search_form_intro">Save these filters to repeat this search later or run it automatically while the app is active.</string>
+    <string name="custom_search_name">Search name</string>
+    <string name="custom_search_role">Job category</string>
+    <string name="custom_search_role_placeholder">Select a category</string>
+    <string name="custom_search_query">Keywords (optional)</string>
+    <string name="custom_search_workplace">Workplace</string>
+    <string name="custom_search_location">Country or location (optional)</string>
+    <string name="custom_search_employment">Employment type (optional)</string>
+    <string name="custom_search_exclude_english">Exclude listings that explicitly require English</string>
+    <string name="custom_search_max_results">Maximum results (1–100)</string>
+    <string name="custom_search_max_results_error">Enter a whole number between 1 and 100.</string>
+    <string name="custom_search_interval_label">Automatic interval</string>
+    <string name="custom_search_interval_option">Every %1$d h</string>
+    <plurals name="custom_search_auto_runs">
+        <item quantity="one">Runs automatically every %1$d hour</item>
+        <item quantity="other">Runs automatically every %1$d hours</item>
+    </plurals>
+    <string name="custom_search_automatic_runs">Run automatically</string>
+    <string name="custom_search_automatic_runs_help">When on, the app repeats this search on the selected interval while it is running. Turn off to keep the filters and run them manually.</string>
+    <string name="custom_search_enabled">Run automatically for %1$s</string>
+    <string name="custom_search_disabled_state">Automatic runs paused</string>
+    <string name="custom_search_create_title">New saved search</string>
+    <string name="custom_search_edit_title">Edit saved search</string>
+    <string name="custom_search_save">Save</string>
+    <string name="custom_search_cancel">Cancel</string>
+    <string name="custom_search_close">Close</string>
+    <string name="custom_search_validation_error">Enter a name, select a job category, 1 to 100
+        results, and an interval between 2 and 8 hours.</string>
+    <string name="custom_search_saved">Saved search stored.</string>
+    <string name="custom_search_saved_offline">Saved search stored on this device. Refresh local data to apply it.</string>
+    <string name="custom_search_save_error">Could not save the search.</string>
+    <string name="custom_search_deleted">Saved search deleted.</string>
+    <string name="custom_search_deleted_offline">Deleted on this device. Refresh local data to apply the change.</string>
+    <string name="custom_search_delete_error">Could not delete the saved search.</string>
+    <string name="custom_search_delete_title">Delete saved search?</string>
+    <string name="custom_search_delete_body">Delete "%1$s" and its stored run history?</string>
+    <string name="custom_search_delete_confirm">Delete</string>
+    <string name="custom_search_edit">Edit</string>
+    <string name="custom_search_run_now">Run now</string>
+    <string name="custom_search_running">Running search…</string>
+    <string name="custom_search_history">Results</string>
+    <string name="custom_search_history_title">Results and run history</string>
+    <string name="custom_search_history_empty">Run this search to store results. Saved results can
+        be viewed offline.</string>
+    <string name="custom_search_history_error">Could not refresh run history. Showing saved runs
+        when available.</string>
+    <string name="custom_search_history_loading">Loading results.</string>
+    <string name="custom_search_history_refresh">Refresh history</string>
+    <string name="custom_search_role_value">Category: %1$s</string>
+    <string name="custom_search_query_value">Keywords: %1$s</string>
+    <string name="custom_search_location_value">Location: %1$s</string>
+    <string name="custom_search_employment_value">Employment type: %1$s</string>
+    <string name="custom_search_max_results_summary">Max results: %1$d</string>
+    <string name="custom_search_last_run">Last run: %1$s</string>
+    <string name="custom_search_never_run">Not run yet</string>
+    <string name="custom_search_last_status_ok">Last run completed</string>
+    <string name="custom_search_last_status_error">Last run failed</string>
+    <string name="custom_search_last_counts">Results: %1$d, new: %2$d</string>
+    <string name="custom_search_last_error_detail">Last error: %1$s</string>
+    <string name="custom_search_run_offline">Running a search now requires network access to the job providers. Saved searches and history remain available offline.</string>
+    <string name="custom_search_run_error_message">Could not run the search.</string>
+    <string name="custom_search_run_completed">Search completed. Results saved.</string>
+    <string name="custom_search_run_failed">The run recorded an error. Check the results for
+        details.</string>
+    <string name="custom_search_run_counts">Results: %1$d, new: %2$d</string>
+    <string name="custom_search_run_error">Run failed: %1$s</string>
+    <string name="custom_search_run_time">Run at %1$s</string>
+    <string name="custom_search_run_no_results">This run returned no matching vacancies.</string>
+    <string name="custom_search_status_ok">Completed</string>
+    <string name="custom_search_status_error">Failed</string>
+</resources>

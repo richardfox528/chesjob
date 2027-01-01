@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">ChesJob</string>
+    <string name="accessibility_service_name">Job post capture</string>
+</resources>

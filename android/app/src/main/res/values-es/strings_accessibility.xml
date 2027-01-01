@@ -1,0 +1,10 @@
+<resources>
+    <string name="accessibility_service_description">Servicio opcional de captura y rellenado de formularios. El botón flotante de captura lee el texto visible solo cuando lo tocas y puede tomar una captura puntual al tocarlo para reconocer imágenes en el dispositivo. Los cambios de ventana se inspeccionan solo para detectar formularios de solicitud de empleo y habilitar la acción de rellenado en el menú de pulsación larga del control flotante; los formularios se rellenan solo tras confirmar una vista previa y pueden cancelarse en cualquier momento. No registra la pantalla continuamente ni guarda capturas.</string>
+    <string name="capture_notification_channel">Servicio de captura</string>
+    <string name="capture_notification_title">El servicio de captura está activo</string>
+    <string name="capture_notification_enabled">El botón flotante está activado. Toca para abrir la app.</string>
+    <string name="capture_notification_analyzing_image">Analizando la imagen de la pantalla…</string>
+    <string name="capture_notification_permission_required">Permite las notificaciones para ver cuándo está activo el servicio de captura.</string>
+    <string name="capture_notification_stop">Desactivar captura</string>
+    <string name="capture_stop_description">Desactivar el botón flotante de captura</string>
+</resources>

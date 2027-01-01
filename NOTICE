@@ -1,0 +1,11 @@
+ChesJob - Job Application Assistant
+Copyright 2026 Richard
+
+This product is licensed under the Apache License, Version 2.0.
+See the LICENSE file for the full license text.
+
+Third-party components retain their own licenses and terms, including:
+- AndroidX, Jetpack Compose, Kotlin, and kotlinx libraries (Apache License 2.0)
+- Retrofit and OkHttp (Apache License 2.0)
+- OpenCV (Apache License 2.0)
+- ML Kit Text Recognition (Google APIs and ML Kit terms)

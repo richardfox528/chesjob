@@ -1,0 +1,79 @@
+<resources>
+    <string name="custom_search_intro">Las búsquedas guardadas conservan tus filtros en el backend local cifrado. Las búsquedas activas se ejecutan automáticamente cada 2 a 8 horas mientras la aplicación está en marcha; los proveedores se consultan como máximo cada 6 horas y los resultados junto con el historial se guardan localmente para consultarlos sin conexión.</string>
+    <string name="custom_search_add">Nueva búsqueda guardada</string>
+    <string name="custom_search_loading">Cargando búsquedas guardadas.</string>
+    <string name="custom_search_empty">Aún no hay búsquedas guardadas. Configura los filtros en
+        Buscar y pulsa Guardar búsqueda, o crea una aquí.</string>
+    <string name="custom_search_error">No se pudieron cargar las búsquedas guardadas. Intenta actualizar los datos locales.</string>
+    <string name="custom_search_form_intro">Guarda estos filtros para repetir la búsqueda más tarde o ejecutarla automáticamente mientras la aplicación está activa.</string>
+    <string name="custom_search_name">Nombre de la búsqueda</string>
+    <string name="custom_search_role">Categoría de empleo</string>
+    <string name="custom_search_role_placeholder">Selecciona una categoría</string>
+    <string name="custom_search_query">Palabras clave (opcional)</string>
+    <string name="custom_search_workplace">Modalidad</string>
+    <string name="custom_search_location">País o ubicación (opcional)</string>
+    <string name="custom_search_employment">Tipo de contrato (opcional)</string>
+    <string name="custom_search_exclude_english">Excluir ofertas que exijan inglés explícitamente</string>
+    <string name="custom_search_max_results">Máximo de resultados (1–100)</string>
+    <string name="custom_search_max_results_error">Ingresa un número entero entre 1 y 100.</string>
+    <string name="custom_search_interval_label">Intervalo automático</string>
+    <string name="custom_search_interval_option">Cada %1$d h</string>
+    <plurals name="custom_search_auto_runs">
+        <item quantity="one">Se ejecuta automáticamente cada %1$d hora</item>
+        <item quantity="many">Se ejecuta automáticamente cada %1$d horas</item>
+        <item quantity="other">Se ejecuta automáticamente cada %1$d horas</item>
+    </plurals>
+    <string name="custom_search_automatic_runs">Ejecutar automáticamente</string>
+    <string name="custom_search_automatic_runs_help">Si está activo, la aplicación repite esta búsqueda en el intervalo elegido mientras está en marcha. Desactívalo para conservar los filtros y ejecutarlos manualmente.</string>
+    <string name="custom_search_enabled">Ejecutar automáticamente para %1$s</string>
+    <string name="custom_search_disabled_state">Ejecuciones automáticas pausadas</string>
+    <string name="custom_search_create_title">Nueva búsqueda guardada</string>
+    <string name="custom_search_edit_title">Editar búsqueda guardada</string>
+    <string name="custom_search_save">Guardar</string>
+    <string name="custom_search_cancel">Cancelar</string>
+    <string name="custom_search_close">Cerrar</string>
+    <string name="custom_search_validation_error">Ingresa un nombre, selecciona una categoría de
+        empleo, entre 1 y 100 resultados y un intervalo de 2 a 8 horas.</string>
+    <string name="custom_search_saved">Búsqueda guardada.</string>
+    <string name="custom_search_saved_offline">Búsqueda guardada en este dispositivo. Actualiza los datos locales para aplicarla.</string>
+    <string name="custom_search_save_error">No se pudo guardar la búsqueda.</string>
+    <string name="custom_search_deleted">Búsqueda guardada eliminada.</string>
+    <string name="custom_search_deleted_offline">Eliminada en este dispositivo. Actualiza los datos locales para aplicar el cambio.</string>
+    <string name="custom_search_delete_error">No se pudo eliminar la búsqueda guardada.</string>
+    <string name="custom_search_delete_title">¿Eliminar búsqueda guardada?</string>
+    <string name="custom_search_delete_body">¿Eliminar "%1$s" y su historial de ejecuciones?</string>
+    <string name="custom_search_delete_confirm">Eliminar</string>
+    <string name="custom_search_edit">Editar</string>
+    <string name="custom_search_run_now">Ejecutar ahora</string>
+    <string name="custom_search_running">Ejecutando búsqueda…</string>
+    <string name="custom_search_history">Resultados</string>
+    <string name="custom_search_history_title">Resultados e historial</string>
+    <string name="custom_search_history_empty">Ejecuta esta búsqueda para guardar resultados. Los
+        resultados guardados se pueden consultar sin conexión.</string>
+    <string name="custom_search_history_error">No se pudo actualizar el historial. Se muestran las
+        ejecuciones guardadas si existen.</string>
+    <string name="custom_search_history_loading">Cargando resultados.</string>
+    <string name="custom_search_history_refresh">Actualizar historial</string>
+    <string name="custom_search_role_value">Categoría: %1$s</string>
+    <string name="custom_search_query_value">Palabras clave: %1$s</string>
+    <string name="custom_search_location_value">Ubicación: %1$s</string>
+    <string name="custom_search_employment_value">Tipo de contrato: %1$s</string>
+    <string name="custom_search_max_results_summary">Máximo de resultados: %1$d</string>
+    <string name="custom_search_last_run">Última ejecución: %1$s</string>
+    <string name="custom_search_never_run">Aún no se ha ejecutado</string>
+    <string name="custom_search_last_status_ok">Última ejecución completada</string>
+    <string name="custom_search_last_status_error">Última ejecución fallida</string>
+    <string name="custom_search_last_counts">Resultados: %1$d, nuevos: %2$d</string>
+    <string name="custom_search_last_error_detail">Último error: %1$s</string>
+    <string name="custom_search_run_offline">Ejecutar una búsqueda ahora requiere acceso de red a los proveedores de empleo. Tus búsquedas e historial guardados siguen disponibles sin conexión.</string>
+    <string name="custom_search_run_error_message">No se pudo ejecutar la búsqueda.</string>
+    <string name="custom_search_run_completed">Búsqueda completada. Resultados guardados.</string>
+    <string name="custom_search_run_failed">La ejecución registró un error. Revisa los resultados
+        para ver los detalles.</string>
+    <string name="custom_search_run_counts">Resultados: %1$d, nuevos: %2$d</string>
+    <string name="custom_search_run_error">Ejecución fallida: %1$s</string>
+    <string name="custom_search_run_time">Ejecución: %1$s</string>
+    <string name="custom_search_run_no_results">Esta ejecución no encontró ofertas compatibles.</string>
+    <string name="custom_search_status_ok">Completada</string>
+    <string name="custom_search_status_error">Fallida</string>
+</resources>

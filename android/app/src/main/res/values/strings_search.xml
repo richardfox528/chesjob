@@ -1,0 +1,117 @@
+<resources>
+    <string name="search_title">Find public jobs</string>
+    <string name="search_tab_search">Search</string>
+    <string name="search_tab_saved">Saved searches</string>
+    <string name="search_tab_saved_count">Saved searches (%1$d)</string>
+    <string name="search_intro">Search current public listings from the configured job providers. Review the source and application link before applying.</string>
+    <string name="search_keyword_label">Job title or keywords</string>
+    <string name="search_keyword_hint">e.g. React developer</string>
+    <string name="search_role_label">Job category</string>
+    <string name="search_workplace_label">Workplace</string>
+    <string name="search_workplace_all">All</string>
+    <string name="search_workplace_remote">Remote</string>
+    <string name="search_workplace_onsite">On-site</string>
+    <string name="search_location_label">Country or location</string>
+    <string name="search_location_hint">Enter a country, location, or ISO code (MX, CO)</string>
+    <string name="search_location_help">Filters provider location text; recognized country codes are converted to names. Available countries depend on listings.</string>
+    <string name="search_role_all">All categories</string>
+    <string name="search_location_suggestions">Locations in these results</string>
+    <plurals name="search_location_show_more">
+        <item quantity="one">+ %1$d more</item>
+        <item quantity="other">+ %1$d more</item>
+    </plurals>
+    <string name="search_location_dialog_title">Available locations</string>
+    <string name="search_location_dialog_subtitle">Select a location to filter results</string>
+    <string name="search_location_dialog_search_hint">Filter locations…</string>
+    <string name="search_location_dialog_close">Close</string>
+    <string name="search_location_value">Location: %1$s</string>
+    <string name="search_unknown_location">Not specified</string>
+    <string name="search_employment_label">Employment type</string>
+    <string name="search_employment_full_time">Full time</string>
+    <string name="search_employment_part_time">Part time</string>
+    <string name="search_employment_contract">Contract</string>
+    <string name="search_employment_freelance">Freelance</string>
+    <string name="search_employment_temporary">Temporary</string>
+    <string name="search_employment_internship">Internship</string>
+    <string name="search_employment_volunteer">Volunteer</string>
+    <string name="search_filter_all">All types</string>
+    <string name="search_provider_label">Filter results by source</string>
+    <string name="search_provider_all_sources">All enabled sources</string>
+    <string name="search_exclude_english">Exclude listings that explicitly require English</string>
+    <string name="search_action">Search vacancies</string>
+    <string name="search_save_custom">Save search</string>
+    <string name="search_loading">Searching…</string>
+    <string name="search_retry">Try again</string>
+    <string name="search_error">Could not search public listings. Check the network connection and try again.</string>
+    <plurals name="search_result_count">
+        <item quantity="one">%1$d matching vacancy</item>
+        <item quantity="other">%1$d matching vacancies</item>
+    </plurals>
+    <string name="search_empty">No vacancies match these filters. Try changing the role, location, or workplace.</string>
+    <string name="search_not_started">Choose filters and search to view available public vacancies.</string>
+    <string name="search_tags">Skills: %1$s</string>
+    <string name="search_source">Source: %1$s</string>
+    <string name="search_open_application">Open application link</string>
+    <string name="search_view_listing_details">View listing</string>
+    <string name="search_add_to_queue">Add to review</string>
+    <string name="search_queue_loading">Adding…</string>
+    <string name="search_queued">In review</string>
+    <string name="search_open_error">Could not open this listing link.</string>
+    <plurals name="search_sources_count">
+        <item quantity="one">%1$d source</item>
+        <item quantity="other">%1$d sources</item>
+    </plurals>
+    <plurals name="search_sources_refreshed">
+        <item quantity="one">%1$d refreshed</item>
+        <item quantity="other">%1$d refreshed</item>
+    </plurals>
+    <plurals name="search_sources_cached">
+        <item quantity="one">%1$d cached</item>
+        <item quantity="other">%1$d cached</item>
+    </plurals>
+    <plurals name="search_sources_issues">
+        <item quantity="one">%1$d with an issue</item>
+        <item quantity="other">%1$d with issues</item>
+    </plurals>
+    <string name="search_sources_filter_note">Results are combined from enabled sources, then filtered by your role, workplace, location, employment type, keywords, and English preference.</string>
+    <string name="search_sources_show">Show source status</string>
+    <string name="search_sources_hide">Hide source status</string>
+    <string name="search_provider_updated">Updated now</string>
+    <plurals name="search_provider_received">
+        <item quantity="one">%1$d received</item>
+        <item quantity="other">%1$d received</item>
+    </plurals>
+    <plurals name="search_provider_new">
+        <item quantity="one">%1$d new</item>
+        <item quantity="other">%1$d new</item>
+    </plurals>
+    <string name="search_provider_cached">Using stored results. This source is checked at most once per 6 hours.</string>
+    <string name="search_provider_cached_error">Using stored results after a recent source error: %1$s</string>
+    <string name="search_provider_error">Source request failed: %1$s</string>
+    <string name="search_provider_disabled">Not configured: %1$s</string>
+    <string name="search_provider_no_details">No additional details.</string>
+    <string name="browser_title">Job details</string>
+    <string name="browser_back">Page back</string>
+    <string name="browser_forward">Forward</string>
+    <string name="browser_reload">Reload</string>
+    <string name="browser_load_error">This page could not be loaded. Public HTTP pages are blocked; try HTTPS if available.</string>
+    <string name="search_custom_role">Add custom role</string>
+    <string name="search_custom_role_title">Create a custom role</string>
+    <string name="search_custom_role_intro">Describe a real profession or occupational area. Add keywords so jobs for this role are matched.</string>
+    <string name="search_custom_role_profession">Profession or occupational area</string>
+    <string name="search_custom_role_display_es">Spanish display name</string>
+    <string name="search_custom_role_display_en">English display name</string>
+    <string name="search_custom_role_search_query">Search query (optional)</string>
+    <string name="search_custom_role_keywords">Keywords (comma separated)</string>
+    <string name="search_custom_role_aliases">Aliases (comma separated)</string>
+    <string name="search_custom_role_create">Create role</string>
+    <string name="search_custom_role_cancel">Cancel</string>
+    <string name="search_custom_role_error">Could not create the custom role. Use a real profession and a unique name.</string>
+    <string name="search_custom_role_created">Custom role created.</string>
+    <string name="search_roles_error">Could not load roles. Showing default roles.</string>
+    <string name="search_published_at">Published: %1$s</string>
+    <string name="search_sort_label">Sort by</string>
+    <string name="search_sort_newest">Newest published</string>
+    <string name="search_sort_oldest">Oldest published</string>
+    <string name="search_sort_default">Default order</string>
+</resources>

@@ -1,0 +1,10 @@
+<resources>
+    <color name="brand_primary">#3B5CCC</color>
+    <color name="brand_on_primary">#FFFFFF</color>
+    <color name="brand_secondary">#087E75</color>
+    <color name="brand_background">#F7F8FC</color>
+    <color name="brand_surface">#FFFFFF</color>
+    <color name="brand_on_surface">#171B2C</color>
+    <color name="brand_outline">#747B92</color>
+    <color name="splash_background">#F7F8FC</color>
+</resources>

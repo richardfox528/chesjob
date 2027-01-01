@@ -1,0 +1,10 @@
+<resources>
+    <string name="accessibility_service_description">Optional screen capture and form-fill service. The floating capture button reads visible text only when tapped and may take a single screenshot on that tap to recognize image posts on-device. Window changes are inspected only to detect job application forms and enable the form-fill action in the long-press menu of the floating control; forms are filled only after you confirm a preview and can be canceled at any time. It does not record screen contents continuously or store screenshots.</string>
+    <string name="capture_notification_channel">Capture service</string>
+    <string name="capture_notification_title">Job capture service is active</string>
+    <string name="capture_notification_enabled">The floating capture button is enabled. Tap to open the app.</string>
+    <string name="capture_notification_analyzing_image">Analyzing the screen image…</string>
+    <string name="capture_notification_permission_required">Allow notifications to see when the capture service is active.</string>
+    <string name="capture_notification_stop">Stop capture</string>
+    <string name="capture_stop_description">Turn off the floating capture button</string>
+</resources>

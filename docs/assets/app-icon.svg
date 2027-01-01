@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-labelledby="title desc">
+  <title id="title">ChesJob - Job Application Assistant app icon</title>
+  <desc id="desc">A dark rounded app tile featuring Chester, a dark-coated dog with a warm orange muzzle, sitting inside a circular badge.</desc>
+  <defs>
+    <linearGradient id="sq" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#232732"/>
+      <stop offset="1" stop-color="#0b0d12"/>
+    </linearGradient>
+    <linearGradient id="head" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b2f3a"/>
+      <stop offset="1" stop-color="#14171e"/>
+    </linearGradient>
+    <linearGradient id="ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#20242d"/>
+      <stop offset="1" stop-color="#0e1116"/>
+    </linearGradient>
+    <linearGradient id="tan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f09d4a"/>
+      <stop offset="1" stop-color="#c67228"/>
+    </linearGradient>
+    <linearGradient id="nose" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#333742"/>
+      <stop offset="1" stop-color="#0c0e12"/>
+    </linearGradient>
+    <clipPath id="circ"><circle cx="512" cy="500" r="325"/></clipPath>
+    <path id="earL" d="M372,296 C330,272 272,286 250,330 C230,370 236,436 266,478
+                       C288,508 322,512 340,486 C352,468 352,442 348,416
+                       C344,388 350,330 372,296 Z"/>
+    <path id="stripeL" d="M346,646 C358,720 398,790 456,828 C466,834 478,838 490,840
+                          C430,798 384,724 372,642 C363,644 354,645 346,646 Z"/>
+  </defs>
+
+  <!-- Rounded app tile; the area outside it stays transparent for light and dark README themes. -->
+  <rect x="70" y="70" width="884" height="884" rx="178" fill="url(#sq)"/>
+  <circle cx="512" cy="500" r="325" fill="#282d38"/>
+
+  <g clip-path="url(#circ)">
+    <!-- Neck / chest -->
+    <path d="M340,560 C350,680 420,795 512,840 C604,795 674,680 684,560
+             C650,616 584,648 512,648 C440,648 374,616 340,560 Z" fill="url(#head)"/>
+    <use href="#stripeL" fill="url(#tan)"/>
+    <use href="#stripeL" fill="url(#tan)" transform="translate(1024,0) scale(-1,1)"/>
+    <path d="M455,634 C470,672 488,712 512,752 C536,712 554,672 569,634
+             C552,646 532,652 512,652 C492,652 472,646 455,634 Z" fill="url(#tan)"/>
+
+    <!-- Ears -->
+    <use href="#earL" fill="url(#ear)"/>
+    <use href="#earL" fill="url(#ear)" transform="translate(1024,0) scale(-1,1)"/>
+
+    <!-- Head -->
+    <path d="M512,250 C585,250 640,275 662,330 C678,372 676,430 664,478
+             C652,530 610,600 512,640 C414,600 372,530 360,478
+             C348,430 346,372 362,330 C384,275 440,250 512,250 Z" fill="url(#head)"/>
+
+    <!-- Warm muzzle -->
+    <path d="M512,462 C492,462 478,452 462,440 C430,418 392,420 372,448
+             C350,478 352,540 376,580 C402,622 452,648 512,648
+             C572,648 622,622 648,580 C672,540 674,478 652,448
+             C632,420 594,418 562,440 C546,452 532,462 512,462 Z" fill="url(#tan)"/>
+    <path d="M420,560 C440,610 472,640 512,640 C552,640 584,610 604,560
+             C596,606 560,648 512,648 C464,648 428,606 420,560 Z"
+          fill="#b96f28" opacity="0.5"/>
+
+    <!-- Nose -->
+    <path d="M512,478 C546,478 568,498 568,524 C568,552 542,570 512,570
+             C482,570 456,552 456,524 C456,498 478,478 512,478 Z" fill="url(#nose)"/>
+    <ellipse cx="512" cy="494" rx="32" ry="9" fill="#414652" opacity="0.55"/>
+    <ellipse cx="490" cy="536" rx="7" ry="11" fill="#05060a" transform="rotate(18 490 536)"/>
+    <ellipse cx="534" cy="536" rx="7" ry="11" fill="#05060a" transform="rotate(-18 534 536)"/>
+
+    <!-- Mouth -->
+    <path d="M512,568 L512,586 M512,586 C498,608 468,614 448,602
+             M512,586 C526,608 556,614 576,602"
+          fill="none" stroke="#101216" stroke-width="9" stroke-linecap="round"/>
+
+    <!-- Eyes -->
+    <path d="M384,398 C394,376 446,376 456,398 C446,418 394,418 384,398 Z"
+          fill="#d07c1f" stroke="#101216" stroke-width="6"/>
+    <circle cx="420" cy="399" r="11" fill="#0b0c0f"/>
+    <circle cx="414" cy="393" r="4" fill="#ffffff" opacity="0.92"/>
+    <path d="M568,398 C578,376 630,376 640,398 C630,418 578,418 568,398 Z"
+          fill="#d07c1f" stroke="#101216" stroke-width="6"/>
+    <circle cx="604" cy="399" r="11" fill="#0b0c0f"/>
+    <circle cx="598" cy="393" r="4" fill="#ffffff" opacity="0.92"/>
+
+    <!-- Brows -->
+    <ellipse cx="450" cy="356" rx="21" ry="27" fill="#e6923e" transform="rotate(-12 450 356)"/>
+    <ellipse cx="574" cy="356" rx="21" ry="27" fill="#e6923e" transform="rotate(12 574 356)"/>
+  </g>
+</svg>
