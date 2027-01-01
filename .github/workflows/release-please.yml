@@ -122,6 +122,6 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          ASSET="${{ runner.temp }}/chesjob-${RELEASE_TAG}.apk"
+          ASSET="${{ runner.temp }}/chesjob-${RELEASE_TAG#chesjob-v}.apk"
           cp app/build/outputs/apk/release/app-release.apk "$ASSET"
           gh release upload "$RELEASE_TAG" "$ASSET" --repo "$GITHUB_REPOSITORY" --clobber

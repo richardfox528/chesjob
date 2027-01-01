@@ -3,7 +3,7 @@
   <h1>ChesJob - Job Application Assistant</h1>
   <p><strong>Find jobs. Capture posts. Organize CVs. Apply on your terms.</strong></p>
   <p>
-    <img src="https://img.shields.io/badge/Android-8.1%2B-3DDC84?logo=android&logoColor=white" alt="Android 8.1+" />
+    <img src="https://img.shields.io/badge/Android-10%2B-3DDC84?logo=android&logoColor=white" alt="Android 10+" />
     <img src="https://img.shields.io/badge/Kotlin-Jetpack%20Compose-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin and Jetpack Compose" />
     <img src="https://img.shields.io/badge/Storage-Encrypted%20SQLite-003B57?logo=sqlite&logoColor=white" alt="Encrypted SQLite storage" />
   </p>
@@ -95,7 +95,7 @@ location.
 
 - Android Studio with the Android SDK 37.1 platform and build tools.
 - JDK 17 or later.
-- A device or emulator running Android 8.1 (API 27) or later.
+- A device or emulator running Android 10 (API 29) or later.
 
 Open `android/` in Android Studio, or build from PowerShell with the Gradle
 wrapper:
@@ -161,9 +161,9 @@ image, then OpenCV contrast and adaptive-threshold preprocessing with ML Kit;
 sparse results are retried on overlapping tiles. Images remain on-device. The
 floating capture button reads accessible screen text and, when needed on
 Android 11 and later, takes a single screenshot only on that tap to run
-on-device OCR for image posts or posts without a visible email. On Android 8.1
-through 10, the app requests a one-time screen capture permission in the app
-and captures a single frame on that tap through a temporary foreground service.
+on-device OCR for image posts or posts without a visible email. On Android 10,
+the app requests a one-time screen capture permission in the app and captures a
+single frame on that tap through a temporary foreground service.
 The screenshot is processed locally and is not stored or uploaded. On-device
 OCR uses OpenCV pixel preprocessing (contrast enhancement, sharpening,
 adaptive and Otsu thresholding, upscaling, and contour-based text-region
